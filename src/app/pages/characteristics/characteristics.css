@@ -1,0 +1,87 @@
+.characteristics {
+    margin: 0;
+    padding: 100px 150px;
+    background-color: #faf8f2;
+}
+
+.title-chr {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+h5 {
+    font-family: "Montserrat" ,sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #a08465;
+}
+
+h2 {
+    font-family: "Montaga", serif;
+    font-size: 3.8rem;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;  
+}
+
+.title-chr p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #4d4941c5;
+}
+
+.features-container .feature-card h3 {
+    font-family: "Montaga", serif;
+}
+
+.features-container {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    padding-top: 50px;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 40px;
+    width: 300px;
+    height: 280px;
+    border-radius: 16px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0 2px 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.feature-card:hover {
+    transform: scale(1.04);
+    transition: all 0.3s ease-in-out;
+}
+
+.feature-card p {
+    color: #4d4941c5;
+    padding-top: 10px;
+    line-height: 1.4;
+    font-size: 15px;
+}
+
+.feature-card .icon {
+    width: 60px;
+    height: 60px;
+    background-color: #f8eadc5d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.feature-card h3 {
+    padding-top: 20px;
+    font-size: 17px;
+}

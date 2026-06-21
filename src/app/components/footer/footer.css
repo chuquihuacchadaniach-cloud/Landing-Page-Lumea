@@ -1,0 +1,88 @@
+footer {
+    background-color: #1B1B1E;
+    height: auto;
+    padding: 0 50px 0 50px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section {
+    display: flex;
+}
+
+div {
+    padding: 50px;
+}
+
+footer div ul li a{
+    text-decoration: none;
+}
+
+footer div ul {
+    list-style: none;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+h6 {
+    font-family: "Montaga", serif;
+    font-size: 16px;
+    color: #977e62;
+}
+
+#title {
+    color: #ffecd7;
+    font-size: 1.3rem;
+}
+
+p, a {
+    color: #B1A89E;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13.5px;
+}
+
+.parraf {
+    padding-top: 10px;
+}
+
+#sect1 {
+    width: 600px;
+}
+
+#sect3 {
+    margin-left: 200px;
+}
+
+#sect2 {
+    width: 300px;
+}
+
+hr {
+    border-top: 1px solid rgb(182, 168, 144);
+}
+
+#foot2 {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+    padding-top: -50px;
+}
+
+.p-foot2 {
+    font-size: 12px;
+}
+
+.foot2-1 {
+    display: flex;
+    margin-right: auto;
+}
+
+.foot2-2 {
+    display: flex;
+    margin-left: auto;
+    gap: 10px;
+}
